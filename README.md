@@ -10,16 +10,16 @@
 
 ### Exchange crypto without handing it to anyone.
 
-<img src="https://img.shields.io/badge/Category-Utilities-c9a855?style=for-the-badge&labelColor=0d0d0d" alt="Category: Utilities"/>
-<img src="https://img.shields.io/badge/Status-New-c9a855?style=for-the-badge&labelColor=0d0d0d" alt="Status: New"/>
-<a href="https://riderswap.io/"><img src="https://img.shields.io/badge/Website-riderswap.io-1a1a1a?style=for-the-badge&labelColor=0d0d0d&logo=googlechrome&logoColor=white" alt="Website"/></a>
-<a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/Telegram-%40drogoz-1a1a1a?style=for-the-badge&labelColor=0d0d0d&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<img src="https://img.shields.io/badge/Category-Utilities-c9c9c9?style=for-the-badge&labelColor=0a0a0a" alt="Category: Utilities"/>
+<img src="https://img.shields.io/badge/Status-New-c9c9c9?style=for-the-badge&labelColor=0a0a0a" alt="Status: New"/>
+<a href="https://riderswap.io/"><img src="https://img.shields.io/badge/Website-riderswap.io-1f1f1f?style=for-the-badge&labelColor=0a0a0a&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/Telegram-%40drogoz-1f1f1f?style=for-the-badge&labelColor=0a0a0a&logo=telegram&logoColor=white" alt="Telegram"/></a>
 
-<a href="https://drogoz.network"><img src="https://img.shields.io/badge/Part%20of-Drogoz%20Network-c9a855?style=for-the-badge&labelColor=000000" alt="Part of Drogoz Network"/></a>
+<a href="https://drogoz.network"><img src="https://img.shields.io/badge/Part%20of-Drogoz%20Network-c9c9c9?style=for-the-badge&labelColor=000000" alt="Part of Drogoz Network"/></a>
 
 <br/>
 
-<a href="https://riderswap.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%20Website-ffffff?style=for-the-badge" alt="Website"/></a> <a href="https://drogoz.network/services/riderswap/"><img src="https://img.shields.io/badge/%F0%9F%93%84%20%20Details%20on%20drogoz.network-1a1a1a?style=for-the-badge" alt="Details"/></a> <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%F0%9F%8E%A5%20%20Free%20live%20demonstration-c9a855?style=for-the-badge" alt="Demo"/></a>
+<a href="https://riderswap.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%20Website-ffffff?style=for-the-badge" alt="Website"/></a> <a href="https://drogoz.network/services/riderswap/"><img src="https://img.shields.io/badge/%F0%9F%93%84%20%20Details%20on%20drogoz.network-1f1f1f?style=for-the-badge" alt="Details"/></a> <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%F0%9F%8E%A5%20%20Free%20live%20demonstration-c9c9c9?style=for-the-badge" alt="Demo"/></a>
 
 </div>
 
@@ -96,8 +96,8 @@ Every exchange has its own live tracking page and RiderSwap runs its own Telegra
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="assets/riderswap-site-0.jpg" alt="RiderSwap — Exchange crypto without handing it to anyone"/><br/><sub>RiderSwap — Exchange crypto without handing it to anyone</sub></td>
-<td width="50%" align="center"><img src="assets/riderswap-og.png" alt="RiderSwap — instant non-custodial crypto exchange"/><br/><sub>RiderSwap — instant non-custodial crypto exchange</sub></td>
+<td width="50%" align="center"><img src="assets/riderswap-site-0.jpg" alt="RiderSwap exchange interface"/><br/><sub>RiderSwap exchange interface</sub></td>
+<td width="50%" align="center"><img src="assets/riderswap-og.png" alt="Transaction tracking"/><br/><sub>Transaction tracking</sub></td>
 </tr>
 </table>
 
@@ -108,7 +108,7 @@ Every exchange has its own live tracking page and RiderSwap runs its own Telegra
 **From pair to payout — without custody**
 
 ```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#1a1a1a', 'primaryTextColor': '#ffffff', 'primaryBorderColor': '#c9a855', 'lineColor': '#c9a855', 'secondaryColor': '#0d0d0d', 'tertiaryColor': '#0d0d0d', 'clusterBkg': '#0d0d0d', 'clusterBorder': '#404040', 'edgeLabelBackground': '#0d0d0d', 'fontFamily': 'Inter, Segoe UI, sans-serif' } } }%%
+%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#1f1f1f', 'primaryTextColor': '#ffffff', 'primaryBorderColor': '#c9c9c9', 'lineColor': '#c9c9c9', 'secondaryColor': '#0a0a0a', 'tertiaryColor': '#0a0a0a', 'clusterBkg': '#0a0a0a', 'clusterBorder': '#404040', 'edgeLabelBackground': '#0a0a0a', 'fontFamily': 'Inter, Segoe UI, sans-serif' } } }%%
 flowchart LR
     A["Choose a pair<br/>floating or fixed rate"] --> B["Paste payout address<br/>memo / tag checks · optional refund address"]
     B --> C["Send from YOUR wallet<br/>exact amount · deposit address · QR"]
@@ -142,8 +142,8 @@ RiderSwap is part of the **Utilities** bundle (−2%) — *Core utility tools* �
 
 | Bundle | Discount | Included |
 |---|---|---|
-| **Utilities** | −2% | Drog AI, MyMask AI, Replika, IMPERATORI, RiderSwap, Vadira, Skriper |
-| **All In One** | −10% | Drog AI, MyMask AI, Replika, Lidaro AI, IMPERATORI, ZOI Talks, RiderSwap, VerifHub AI, Vadira, Skriper |
+| **Utilities** | −2% | MyMask AI, Replika, IMPERATORI, RiderSwap, Vadira, Skriper |
+| **All In One** | −10% | MyMask AI, Replika, Lidaro AI, IMPERATORI, ZOI Talks, RiderSwap, VerifHub AI, Vadira, Skriper |
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
@@ -154,7 +154,7 @@ RiderSwap is part of the **Utilities** bundle (−2%) — *Core utility tools* �
 **A live demonstration is 100% free on every product.**<br/>
 See RiderSwap in action before you pay — our agent gets in touch and walks you through a live demonstration.
 
-<a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/Request%20a%20free%20demonstration%20on%20Telegram-c9a855?style=for-the-badge&logo=telegram&logoColor=black" alt="Request a demonstration"/></a>
+<a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/Request%20a%20free%20demonstration%20on%20Telegram-c9c9c9?style=for-the-badge&logo=telegram&logoColor=black" alt="Request a demonstration"/></a>
 
 <sub>Registration is handled by our team — get in touch and receive personal access.</sub>
 
@@ -184,12 +184,12 @@ See RiderSwap in action before you pay — our agent gets in touch and walks you
   <b>Made by <a href="https://drogoz.network">Drogoz Network</a></b><br/>
   <sub>One network — all your services · Premium SaaS Network</sub>
   <br/><br/>
-  <a href="https://github.com/deepdrogo/deepdrogo"><img src="https://img.shields.io/badge/%E2%86%90%20Back%20to%20the%20Drogoz%20Network%20profile-0d0d0d?style=flat-square" alt="Profile"/></a>
-  <a href="https://drogoz.network"><img src="https://img.shields.io/badge/drogoz.network-1a1a1a?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%40drogoz-1a1a1a?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
-  <a href="mailto:hello@drogoz.network"><img src="https://img.shields.io/badge/hello%40drogoz.network-1a1a1a?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/deepdrogo/deepdrogo"><img src="https://img.shields.io/badge/%E2%86%90%20Back%20to%20the%20Drogoz%20Network%20profile-0a0a0a?style=flat-square" alt="Profile"/></a>
+  <a href="https://drogoz.network"><img src="https://img.shields.io/badge/drogoz.network-1f1f1f?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%40drogoz-1f1f1f?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="mailto:hello@drogoz.network"><img src="https://img.shields.io/badge/hello%40drogoz.network-1f1f1f?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <br/><br/>
-  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/drog-ai">Drog AI</a> · <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a></sub>
+  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a></sub>
   <br/><br/>
   <sub>© 2026 Drogoz Network. All rights reserved. Provided strictly for lawful use — see the <a href="https://drogoz.network/legal/">Legal Center</a>. Each user is solely responsible for how they use the software.</sub>
 </div>
